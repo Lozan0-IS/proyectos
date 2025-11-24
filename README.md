@@ -1,0 +1,1 @@
+Este archivo contiene las configuraciones necesarias para las simulaciones de red utilizando Cisco Packet Tracer. Incluye parámetros predeterminados para la topología, direccionamiento IP, y reglas de seguridad. Modifique los valores según la necesidad de cada práctica.
